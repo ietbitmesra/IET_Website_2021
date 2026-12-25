@@ -1,0 +1,21 @@
+[build]
+  command = "echo '301 redirect site'"
+  publish = "static"
+
+[[redirects]]
+  from = "/previous-teams"
+  to = "https://www.ietbitmesra.com/team"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/previous-teams/"
+  to = "https://www.ietbitmesra.com/team"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/*"
+  to = "https://www.ietbitmesra.com/"
+  status = 301
+  force = true
